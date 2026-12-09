@@ -1,7 +1,7 @@
 name: Daily market update email
 on:
   schedule:
-    - cron: "20 10 * * 1-5"   # 10:20 UTC = 3:50 PM IST, Mon-Fri
+  - cron: "45 9 * * 1-5"   # 09:45 UTC = 3:15 PM IST, Mon-Fri
   workflow_dispatch: {}        # manual "Run workflow" button
 permissions:
   contents: write
