@@ -8,7 +8,7 @@
 <meta name="format-detection" content="telephone=no,address=no,email=no,date=no">
 <meta name="color-scheme" content="light dark">
 <meta name="supported-color-schemes" content="light dark">
-<title>Market ki Halchal - 23 Dec 2026</title>
+<title>Market ki Halchal - 24 Dec 2026</title>
 <!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><style>td,th,div,p,a,h1,h2,h3{font-family:Arial,Helvetica,sans-serif !important;}</style><![endif]-->
 <style>
   body,table,td,a{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;}
@@ -29,7 +29,7 @@
 </head>
 <body style="margin:0;padding:0;background-color:#070b22;">
 <div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">
-  Sensex 82,815.05 (−0.56%) | Nifty 25,526.00 (−0.14%)&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;
+  Sensex 82,141.19 (−0.99%) | Nifty 25,280.40 (−0.96%)&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;
 </div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#070b22" style="background-color:#070b22;">
 <tr><td align="center" style="padding:0;">
@@ -52,7 +52,7 @@
 
   <!-- DATE -->
   <tr><td align="center" style="padding:12px 20px 0 20px;font:500 14px/20px Arial,Helvetica,sans-serif;color:#dfe5ff;letter-spacing:.5px;">
-    23 DECEMBER 2026 &nbsp;|&nbsp; 04:03 PM
+    24 DECEMBER 2026 &nbsp;|&nbsp; 04:08 PM
   </td></tr>
 
   <!-- INDICES -->
@@ -60,19 +60,19 @@
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
     
       <td class="col" width="50%" align="center" valign="top">
-        <div class="idx-name" style="font:bold 20px/26px Arial,Helvetica,sans-serif;color:#ffffff;">SENSEX: 82,815.05</div>
+        <div class="idx-name" style="font:bold 20px/26px Arial,Helvetica,sans-serif;color:#ffffff;">SENSEX: 82,141.19</div>
         <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin-top:8px;"><tr>
           <td bgcolor="#4a2230" style="background-color:#4a2230;border-radius:20px;padding:6px 16px;font:bold 15px/20px Arial,Helvetica,sans-serif;color:#ff6b6b;">
-            &#9660; −462.77 (−0.56%)
+            &#9660; −824.14 (−0.99%)
           </td></tr></table>
       </td>
       <td class="vgap" style="font-size:0;line-height:0;height:0;">&nbsp;</td>
     
       <td class="col" width="50%" align="center" valign="top">
-        <div class="idx-name" style="font:bold 20px/26px Arial,Helvetica,sans-serif;color:#ffffff;">NIFTY: 25,526.00</div>
+        <div class="idx-name" style="font:bold 20px/26px Arial,Helvetica,sans-serif;color:#ffffff;">NIFTY: 25,280.40</div>
         <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin-top:8px;"><tr>
           <td bgcolor="#4a2230" style="background-color:#4a2230;border-radius:20px;padding:6px 16px;font:bold 15px/20px Arial,Helvetica,sans-serif;color:#ff6b6b;">
-            &#9660; −36.55 (−0.14%)
+            &#9660; −245.60 (−0.96%)
           </td></tr></table>
       </td>
       
@@ -89,53 +89,43 @@
           <tr><td colspan="2" align="center" bgcolor="#14604d" style="background-color:#14604d;border-radius:10px 10px 0 0;padding:12px 8px;font:bold 16px/20px Arial,Helvetica,sans-serif;color:#25f58a;">Top Gainers - NIFTY 50</td></tr>
           
           <tr bgcolor="#0b3d31" style="background-color:#0b3d31;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Cipla</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,564.50<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+51.10 (+3.38%)</span></td>
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Adani Enterpris</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">2,286.80<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+26.80 (+1.19%)</span></td>
           </tr>
           
           <tr bgcolor="#0e4a3c" style="background-color:#0e4a3c;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Eternal</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">410.50<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+12.55 (+3.15%)</span></td>
-          </tr>
-          
-          <tr bgcolor="#0b3d31" style="background-color:#0b3d31;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">TATA Cons. Prod</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,159.70<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+25.60 (+2.26%)</span></td>
-          </tr>
-          
-          <tr bgcolor="#0e4a3c" style="background-color:#0e4a3c;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Bajaj Finance</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,087.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+19.30 (+1.81%)</span></td>
-          </tr>
-          
-          <tr bgcolor="#0b3d31" style="background-color:#0b3d31;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Dr. Reddy&#39;s Labo</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,345.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+23.80 (+1.80%)</span></td>
-          </tr>
-          
-          <tr bgcolor="#0e4a3c" style="background-color:#0e4a3c;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">HUL</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">2,189.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+36.50 (+1.70%)</span></td>
-          </tr>
-          
-          <tr bgcolor="#0b3d31" style="background-color:#0b3d31;">
             <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Grasim Industrie</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">3,103.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+41.50 (+1.36%)</span></td>
-          </tr>
-          
-          <tr bgcolor="#0e4a3c" style="background-color:#0e4a3c;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Jio Financial Se</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">204.50<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+2.72 (+1.35%)</span></td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">3,123.40<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+20.40 (+0.66%)</span></td>
           </tr>
           
           <tr bgcolor="#0b3d31" style="background-color:#0b3d31;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Asian Paints</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">2,515.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+30.00 (+1.21%)</span></td>
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Bajaj Auto</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">10,385.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+35.00 (+0.34%)</span></td>
           </tr>
           
           <tr bgcolor="#0e4a3c" style="background-color:#0e4a3c;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Tata Motors Pass</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">253.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+2.35 (+0.94%)</span></td>
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Trent</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">3,211.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+7.50 (+0.23%)</span></td>
+          </tr>
+          
+          <tr bgcolor="#0b3d31" style="background-color:#0b3d31;">
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Hindalco</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">919.55<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+1.80 (+0.20%)</span></td>
+          </tr>
+          
+          <tr bgcolor="#0e4a3c" style="background-color:#0e4a3c;">
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">JSW Steel</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,309.40<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+2.20 (+0.17%)</span></td>
+          </tr>
+          
+          <tr bgcolor="#0b3d31" style="background-color:#0b3d31;">
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Coal India</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">383.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+0.60 (+0.16%)</span></td>
+          </tr>
+          
+          <tr bgcolor="#0e4a3c" style="background-color:#0e4a3c;">
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">State Bank of In</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,092.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#25f58a;">+0.20 (+0.02%)</span></td>
           </tr>
           
         </table>
@@ -150,52 +140,52 @@
           
           <tr bgcolor="#3d1520" style="background-color:#3d1520;">
             <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Tech Mahindra</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">924.10<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−26.65 (−2.80%)</span></td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">890.70<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−33.40 (−3.61%)</span></td>
           </tr>
           
           <tr bgcolor="#4a1a28" style="background-color:#4a1a28;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Max Healthcare</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,109.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−21.00 (−1.86%)</span></td>
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">HUL</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">2,125.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−64.00 (−2.92%)</span></td>
           </tr>
           
           <tr bgcolor="#3d1520" style="background-color:#3d1520;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Coal India</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">382.40<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−5.95 (−1.53%)</span></td>
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Bharat Electroni</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">412.40<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−11.55 (−2.72%)</span></td>
           </tr>
           
           <tr bgcolor="#4a1a28" style="background-color:#4a1a28;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Apollo Hospitals</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">9,484.50<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−127.00 (−1.32%)</span></td>
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Bharti Airtel</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,940.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−50.00 (−2.51%)</span></td>
           </tr>
           
           <tr bgcolor="#3d1520" style="background-color:#3d1520;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Tata Consultancy</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">2,500.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−33.00 (−1.30%)</span></td>
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">ITC</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">296.50<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−7.40 (−2.44%)</span></td>
           </tr>
           
           <tr bgcolor="#4a1a28" style="background-color:#4a1a28;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Maruti Suzuki In</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">13,450.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−175.00 (−1.28%)</span></td>
-          </tr>
-          
-          <tr bgcolor="#3d1520" style="background-color:#3d1520;">
             <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">HCL Technologies</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,425.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−18.10 (−1.25%)</span></td>
-          </tr>
-          
-          <tr bgcolor="#4a1a28" style="background-color:#4a1a28;">
-            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Nestle India</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,294.10<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−15.90 (−1.21%)</span></td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,394.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−31.00 (−2.18%)</span></td>
           </tr>
           
           <tr bgcolor="#3d1520" style="background-color:#3d1520;">
             <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Interglobe Avi</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">5,412.50<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−60.50 (−1.11%)</span></td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">5,300.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−112.50 (−2.08%)</span></td>
           </tr>
           
           <tr bgcolor="#4a1a28" style="background-color:#4a1a28;">
             <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Infosys</td>
-            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,106.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−12.10 (−1.08%)</span></td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">1,083.50<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−22.50 (−2.03%)</span></td>
+          </tr>
+          
+          <tr bgcolor="#3d1520" style="background-color:#3d1520;">
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Asian Paints</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">2,470.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−45.00 (−1.79%)</span></td>
+          </tr>
+          
+          <tr bgcolor="#4a1a28" style="background-color:#4a1a28;">
+            <td align="left" valign="middle" style="padding:10px 6px 10px 10px;font:500 14px/18px Arial,Helvetica,sans-serif;color:#ffffff;">Mahindra &amp; Mahin</td>
+            <td align="right" valign="middle" style="padding:10px 10px 10px 6px;font:bold 14px/17px Arial,Helvetica,sans-serif;color:#ffffff;white-space:nowrap;">3,442.00<br><span style="font:500 11px/14px Arial,Helvetica,sans-serif;color:#ff6b6b;">−62.60 (−1.79%)</span></td>
           </tr>
           
           
@@ -205,7 +195,7 @@
   </td></tr>
 
   <!-- FOOTER LINE -->
-  <tr><td class="px" align="center" style="padding:22px 20px 0 20px;font:500 12px/18px Arial,Helvetica,sans-serif;color:#ffffff;">USD/INR - 92.845 (+0.51%)</td></tr>
+  <tr><td class="px" align="center" style="padding:22px 20px 0 20px;font:500 12px/18px Arial,Helvetica,sans-serif;color:#ffffff;">USD/INR - 92.920 (+0.19%)</td></tr>
 
   <!-- DISCLAIMER -->
   <tr><td class="px" align="center" style="padding:14px 24px 22px 24px;font:11px/16px Arial,Helvetica,sans-serif;color:#aab3d6;">
